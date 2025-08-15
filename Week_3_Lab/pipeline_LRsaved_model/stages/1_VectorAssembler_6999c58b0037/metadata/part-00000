@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1751886188938,"sparkVersion":"3.5.1","uid":"VectorAssembler_6999c58b0037","paramMap":{"outputCol":"Features","inputCols":["age","gender","bmi","bp","tc","ldl","hdl","tch","ltg","glu"]},"defaultParamMap":{"outputCol":"VectorAssembler_6999c58b0037__output","handleInvalid":"error"}}
